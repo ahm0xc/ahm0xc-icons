@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const Gps01Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M12 4.5a1 1 0 0 1-1-1v-2a1 1 0 0 1 2 0v2a1 1 0 0 1-1 1M1.5 11a1 1 0 1 0 0 2h2a1 1 0 1 0 0-2zm19 0a1 1 0 0 0 0 2h2a1 1 0 1 0 0-2zM11 22.5a1 1 0 0 0 2 0v-2a1 1 0 1 0-2 0z" clipRule="evenodd" /><Path fill="#141b34" d="M8.25 12a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0" /><Path fill="#141b34" fillRule="evenodd" d="M12.014 4.5a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15m-9.5 7.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0" clipRule="evenodd" /></Svg>;
+export default Gps01Icon;

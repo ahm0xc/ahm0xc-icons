@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const MoleculesIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M7.25 13.75a4.75 4.75 0 1 1 9.5 0 4.75 4.75 0 0 1-9.5 0m2-9.75a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m-8 16a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m16 0a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0" /><Path fill="#141b34" fillRule="evenodd" d="M12 5a1 1 0 0 1 1 1v4a1 1 0 1 1-2 0V6a1 1 0 0 1 1-1M9.814 15.419a1 1 0 0 1-.233 1.395l-3.5 2.5a1 1 0 1 1-1.162-1.628l3.5-2.5a1 1 0 0 1 1.395.233m4.372 0a1 1 0 0 1 1.395-.233l3.5 2.5a1 1 0 1 1-1.162 1.628l-3.5-2.5a1 1 0 0 1-.233-1.395" clipRule="evenodd" /></Svg>;
+export default MoleculesIcon;

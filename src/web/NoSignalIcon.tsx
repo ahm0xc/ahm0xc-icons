@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const NoSignalIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M16 19a1 1 0 0 1 1-1h3a1 1 0 1 1 0 2h-3a1 1 0 0 1-1-1m-6.5 0a1 1 0 0 1 1-1h3a1 1 0 1 1 0 2h-3a1 1 0 0 1-1-1M3 19a1 1 0 0 1 1-1h3a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1" clipRule="evenodd" /></svg>;
+export default NoSignalIcon;

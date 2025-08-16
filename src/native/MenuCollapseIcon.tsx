@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const MenuCollapseIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M3 5a1 1 0 0 0 0 2h14a1 1 0 1 0 0-2zm0 6a1 1 0 1 0 0 2h10a1 1 0 1 0 0-2zm-1 7a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1M22 8a1 1 0 0 0-1.605-.796l-1.154.876-.06.046c-.897.682-1.656 1.258-2.181 1.79-.552.559-1 1.22-1 2.084s.448 1.525 1 2.084c.525.532 1.284 1.108 2.181 1.79l1.214.922A1 1 0 0 0 22 16z" clipRule="evenodd" /></Svg>;
+export default MenuCollapseIcon;

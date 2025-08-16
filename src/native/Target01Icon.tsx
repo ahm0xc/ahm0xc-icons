@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const Target01Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M12 3a9 9 0 1 0 9 9 9 9 0 0 0-.412-2.7 1 1 0 0 1 1.908-.6c.328 1.043.504 2.152.504 3.3 0 6.075-4.925 11-11 11S1 18.075 1 12 5.925 1 12 1c1.201 0 2.36.193 3.444.55a1 1 0 0 1-.626 1.9A9 9 0 0 0 12 3" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M12 8a4 4 0 1 0 4 4 1 1 0 1 1 2 0 6 6 0 1 1-6-6 1 1 0 1 1 0 2" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M19.5 1a1 1 0 0 1 1 1v1.5H22a1 1 0 1 1 0 2h-2.086l-7.207 7.207a1 1 0 0 1-1.414-1.414L18.5 4.086V2a1 1 0 0 1 1-1" clipRule="evenodd" /></Svg>;
+export default Target01Icon;

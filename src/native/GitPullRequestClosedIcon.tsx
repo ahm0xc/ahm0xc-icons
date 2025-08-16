@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const GitPullRequestClosedIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M6 7a1 1 0 0 1 1 1v8a1 1 0 1 1-2 0V8a1 1 0 0 1 1-1m12 3a1 1 0 0 1 1 1v5a1 1 0 1 1-2 0v-5a1 1 0 0 1 1-1" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M3.25 18a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m0-12a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m12 12a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m.043-14.707a1 1 0 0 1 1.414 0L18 4.586l1.293-1.293a1 1 0 1 1 1.414 1.414L19.414 6l1.293 1.293a1 1 0 0 1-1.414 1.414L18 7.414l-1.293 1.293a1 1 0 1 1-1.414-1.414L16.586 6l-1.293-1.293a1 1 0 0 1 0-1.414" clipRule="evenodd" /></Svg>;
+export default GitPullRequestClosedIcon;

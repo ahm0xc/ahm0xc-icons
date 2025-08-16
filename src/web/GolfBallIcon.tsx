@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const GolfBallIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M12 1a7.75 7.75 0 1 0 0 15.5A7.75 7.75 0 0 0 12 1m-1.995 7c.687 0 1.245-.56 1.245-1.25s-.558-1.25-1.245-1.25h-.01c-.687 0-1.245.56-1.245 1.25S9.308 8 9.996 8zM8 17.875a1 1 0 0 1 1-1c1.156 0 2.19.566 2.917 1.517a.105.105 0 0 0 .166 0c.727-.95 1.761-1.517 2.917-1.517a1 1 0 1 1 0 2c-.775 0-2 .824-2 3a1 1 0 1 1-2 0c0-2.176-1.225-3-2-3a1 1 0 0 1-1-1" clipRule="evenodd" /></svg>;
+export default GolfBallIcon;

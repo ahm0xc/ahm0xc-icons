@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const CommentBlock03Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M12 2.25c-3.089 0-5.763.641-7.686 2.015C2.356 5.663 1.25 7.77 1.25 10.5c0 4.122 2.753 6.944 5.33 8.684a21.4 21.4 0 0 0 3.564 1.92c.478.203 1.329.504 1.627.61l.013.004A.75.75 0 0 0 12.75 21v-2.263c2.771-.097 5.17-.74 6.936-2.002 1.957-1.398 3.064-3.506 3.064-6.235s-1.107-4.837-3.064-6.235C17.763 2.89 15.089 2.25 12 2.25M12.05 6a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9m-2.5 4.5c0-.322.061-.63.172-.914l3.242 3.242A2.5 2.5 0 0 1 9.55 10.5m4.828.914-3.242-3.242a2.5 2.5 0 0 1 3.241 3.241" clipRule="evenodd" /></Svg>;
+export default CommentBlock03Icon;

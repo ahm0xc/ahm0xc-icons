@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const MinusPlus01Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M12 5.75c.69 0 1.25.56 1.25 1.25v5.75H19a1.25 1.25 0 1 1 0 2.5h-5.75V21a1.25 1.25 0 1 1-2.5 0v-5.75H5a1.25 1.25 0 1 1 0-2.5h5.75V7c0-.69.56-1.25 1.25-1.25M20.25 3c0 .69-.56 1.25-1.25 1.25H5a1.25 1.25 0 1 1 0-2.5h14c.69 0 1.25.56 1.25 1.25" clipRule="evenodd" /></svg>;
+export default MinusPlus01Icon;

@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const UserCircleIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M12 1.25C6.063 1.25 1.25 6.063 1.25 12S6.063 22.75 12 22.75 22.75 17.937 22.75 12 17.937 1.25 12 1.25M8.75 8.5a3.25 3.25 0 1 1 4.667 2.926 5.75 5.75 0 0 1 4.333 5.458.75.75 0 0 1-.214.54A7.73 7.73 0 0 1 12 19.75a7.73 7.73 0 0 1-5.535-2.325.75.75 0 0 1-.214-.54 5.75 5.75 0 0 1 4.332-5.46A3.25 3.25 0 0 1 8.75 8.5" clipRule="evenodd" /></Svg>;
+export default UserCircleIcon;

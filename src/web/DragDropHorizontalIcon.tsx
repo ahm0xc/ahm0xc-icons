@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const DragDropHorizontalIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M18 6a2 2 0 0 1 2 2v.006a2 2 0 1 1-4 0V8a2 2 0 0 1 2-2m0 7.994a2 2 0 0 1 2 2V16a2 2 0 1 1-4 0v-.006a2 2 0 0 1 2-2M12 6a2 2 0 0 1 2 2v.006a2 2 0 1 1-4 0V8a2 2 0 0 1 2-2m0 7.994a2 2 0 0 1 2 2V16a2 2 0 1 1-4 0v-.006a2 2 0 0 1 2-2M6 6a2 2 0 0 1 2 2v.006a2 2 0 0 1-4 0V8a2 2 0 0 1 2-2m0 7.994a2 2 0 0 1 2 2V16a2 2 0 1 1-4 0v-.006a2 2 0 0 1 2-2" clipRule="evenodd" /></svg>;
+export default DragDropHorizontalIcon;

@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const CustomizeIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M6.5 2.25a4.25 4.25 0 0 0 0 8.5h11a4.25 4.25 0 0 0 0-8.5zM6.5 9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5m0 4.25a4.25 4.25 0 0 0 0 8.5h11a4.25 4.25 0 0 0 0-8.5zm11 6.75a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5" clipRule="evenodd" /></svg>;
+export default CustomizeIcon;

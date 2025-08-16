@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const ComputerEthernetIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M14.75 2.25H7.945c-1.367 0-2.47 0-3.337.117-.9.12-1.658.38-2.26.981-.602.602-.86 1.36-.981 2.26-.117.867-.117 1.97-.117 3.337v2.11c0 1.367 0 2.47.117 3.337.12.9.38 1.658.981 2.26.602.602 1.36.86 2.26.982.867.116 1.97.116 3.337.116h8.11q.495 0 .945-.002V11.75A4.25 4.25 0 0 1 14.75 8z" /><Path fill="#141b34" fillRule="evenodd" d="M10.5 16.75a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v2.5a.5.5 0 0 0 .5.5h2a1 1 0 1 1 0 2H8a1 1 0 1 1 0-2h2a.5.5 0 0 0 .5-.5zm9-8a1 1 0 0 1 1 1v11a1 1 0 1 1-2 0v-11a1 1 0 0 1 1-1" clipRule="evenodd" /><Path fill="#141b34" d="M17.5 2.25c-.69 0-1.25.56-1.25 1.25v1.25h6.5V3.5c0-.69-.56-1.25-1.25-1.25zm5.25 4h-6.5V8A2.75 2.75 0 0 0 19 10.75h1A2.75 2.75 0 0 0 22.75 8z" /></Svg>;
+export default ComputerEthernetIcon;

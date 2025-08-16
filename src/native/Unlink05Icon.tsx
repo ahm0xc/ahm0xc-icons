@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const Unlink05Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M7 8a4 4 0 1 0 0 8h3a1 1 0 1 1 0 2H7A6 6 0 0 1 7 6h3a1 1 0 1 1 0 2zm6-1a1 1 0 0 1 1-1h3a6 6 0 0 1 0 12h-3a1 1 0 1 1 0-2h3a4 4 0 0 0 0-8h-3a1 1 0 0 1-1-1" clipRule="evenodd" /><Path stroke="#141b34" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15.5 21 14 19.5M8.5 21l1.5-1.5M8.5 3 10 4.5M15.5 3 14 4.5" /></Svg>;
+export default Unlink05Icon;

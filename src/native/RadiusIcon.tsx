@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const RadiusIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M22.75 12c0-5.937-4.813-10.75-10.75-10.75S1.25 6.063 1.25 12 6.063 22.75 12 22.75 22.75 17.937 22.75 12m-8.734 1a2.25 2.25 0 1 1 0-2h2.234v-1a.75.75 0 0 1 1.237-.57l1.204 1.027c.248.212.489.417.661.61.19.212.398.518.398.933s-.208.72-.398.933c-.172.193-.413.398-.661.61l-1.204 1.027A.75.75 0 0 1 16.25 14v-1z" clipRule="evenodd" /></Svg>;
+export default RadiusIcon;

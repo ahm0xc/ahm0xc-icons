@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const NotificationBlock01Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M15.75 20.5a4.249 4.249 0 0 1-7.5 0zM12 2.25q.516.001 1.015.067a5.5 5.5 0 0 0 6.735 8.2v2.239c0 .597.237 1.169.66 1.59l.603.604a2.52 2.52 0 0 1-1.782 4.3H4.77a2.519 2.519 0 0 1-1.782-4.3l.604-.603.15-.165c.327-.4.509-.904.509-1.426V10A7.75 7.75 0 0 1 12 2.25m5.5-1a4.25 4.25 0 1 1 0 8.5 4.25 4.25 0 0 1 0-8.5m-2.197 3.389A2.36 2.36 0 0 0 17.5 7.862c.304 0 .593-.061.86-.166zm2.197-1.5c-.304 0-.594.059-.861.164l3.057 3.057c.105-.267.165-.556.165-.86A2.36 2.36 0 0 0 17.5 3.139" /></Svg>;
+export default NotificationBlock01Icon;

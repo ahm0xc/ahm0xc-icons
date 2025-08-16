@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const UserStatusIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" d="M15.25 19a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0" /><path fill="#141b34" fillRule="evenodd" d="M1.25 12C1.25 6.063 6.063 1.25 12 1.25S22.75 6.063 22.75 12c0 1.118-.17 2.197-.488 3.21a5 5 0 0 0-7.051 7.051A10.8 10.8 0 0 1 12 22.75C6.063 22.75 1.25 17.937 1.25 12M12 5.25a3.25 3.25 0 0 0-1.417 6.176 5.75 5.75 0 0 0-4.332 5.46.75.75 0 0 0 .214.539 7.73 7.73 0 0 0 6.325 2.285 6.25 6.25 0 0 1 3.62-6.4 5.75 5.75 0 0 0-2.993-1.884A3.25 3.25 0 0 0 12 5.25" clipRule="evenodd" /></svg>;
+export default UserStatusIcon;

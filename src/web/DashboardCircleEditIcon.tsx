@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const DashboardCircleEditIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" d="M2.25 6.75a4.5 4.5 0 1 0 9 0 4.5 4.5 0 0 0-9 0m10.5 10.5a4.5 4.5 0 1 0 9 0 4.5 4.5 0 0 0-9 0m-10.5 0a4.5 4.5 0 1 0 9 0 4.5 4.5 0 0 0-9 0M18.033 2.781a1.813 1.813 0 0 1 2.563 0l.623.623a1.813 1.813 0 0 1 0 2.563l-3.349 3.35a3.94 3.94 0 0 1-2.012 1.076l-1.71.342a.75.75 0 0 1-.883-.882l.342-1.71a3.94 3.94 0 0 1 1.077-2.013z" /></svg>;
+export default DashboardCircleEditIcon;

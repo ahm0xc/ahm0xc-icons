@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const TextIndentLessIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M10 4.5a1 1 0 0 0-1-1H4a1 1 0 0 0 0 2h5a1 1 0 0 0 1-1m0 5a1 1 0 0 0-1-1H6a1 1 0 0 0 0 2h3a1 1 0 0 0 1-1m0 5a1 1 0 0 0-1-1H4a1 1 0 1 0 0 2h5a1 1 0 0 0 1-1m0 5a1 1 0 0 0-1-1H6a1 1 0 1 0 0 2h3a1 1 0 0 0 1-1M13 2a1 1 0 0 0-1 1v18a1 1 0 1 0 2 0V3a1 1 0 0 0-1-1" clipRule="evenodd" /><path fill="#141b34" d="M20.779 7.873a1 1 0 0 0-1.406-.152L17.83 8.964c-.606.488-1.195.963-1.57 1.362-.4.427-.76.964-.76 1.674s.36 1.247.76 1.674c.375.4.91.83 1.517 1.32l1.596 1.285A1 1 0 0 0 21 15.5v-7a1 1 0 0 0-.221-.627" /></svg>;
+export default TextIndentLessIcon;

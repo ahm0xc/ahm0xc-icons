@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const AddMaleIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M18.25 13.75a1 1 0 0 1 1 1v2.5h2.5a1 1 0 0 1 0 2h-2.5v2.5a1 1 0 0 1-2 0v-2.5h-2.5a1 1 0 1 1 0-2h2.5v-2.5a1 1 0 0 1 1-1" clipRule="evenodd" /><Path fill="#141b34" d="m14.465 15.766-1.715-.516v-1.938c1.78-1.393 3-3.062 3-6.645 0-2.32-.423-4.417-2.962-4.417 0 0-.895-1-3.046-1-3.037 0-4.992 1.827-4.992 5.417 0 3.583 1.219 5.252 3 6.645v1.938l-3.716 1.118a4.07 4.07 0 0 0-2.76 2.892c-.136.536.327.99.882.99H13.25a2.5 2.5 0 0 1 1.215-4.484" /></Svg>;
+export default AddMaleIcon;

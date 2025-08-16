@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const HourglassIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M19.75 2.25a1 1 0 1 1 0 2h-.5v.954a4.9 4.9 0 0 1-1.669 3.687l-.217.177L13.585 12l3.78 2.932.216.177a4.9 4.9 0 0 1 1.669 3.687v.954h.5a1 1 0 1 1 0 2H4.25a1 1 0 1 1 0-2h.5v-.954c0-1.513.697-2.941 1.886-3.864L10.414 12 6.636 9.068A4.89 4.89 0 0 1 4.75 5.204V4.25h-.5a1 1 0 0 1 0-2zm-13.066 2v.954c0 .908.418 1.766 1.131 2.32L12 10.77l4.185-3.247.13-.108a2.94 2.94 0 0 0 1.001-2.21V4.25z" /></Svg>;
+export default HourglassIcon;

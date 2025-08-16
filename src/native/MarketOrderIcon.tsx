@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const MarketOrderIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M12 8a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-4 2a4 4 0 1 1 1.968 3.446l-4.26 4.261a1 1 0 0 1-1.415-1.414l4.26-4.261A4 4 0 0 1 8 10m14-.01a1 1 0 1 0-2 0V10a1 1 0 1 0 2 0zM19 10a1 1 0 1 0-2 0v.01a1 1 0 1 0 2 0zM3 9a1 1 0 0 1 1 1v.01a1 1 0 1 1-2 0V10a1 1 0 0 1 1-1m3 .01a1 1 0 0 1 1 1v.01a1 1 0 1 1-2 0v-.01a1 1 0 0 1 1-1m7 .98a1 1 0 1 0-2 0V10a1 1 0 1 0 2 0z" clipRule="evenodd" /></Svg>;
+export default MarketOrderIcon;

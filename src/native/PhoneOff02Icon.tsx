@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const PhoneOff02Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M19.25 6.946v8.768L5.72 2.184c.526-.516 1.182-.734 1.937-.836.73-.098 1.657-.098 2.79-.098h3.107c1.133 0 2.058 0 2.79.098.763.103 1.425.325 1.954.854s.751 1.19.854 1.955c.098.73.098 1.656.098 2.79m-14.5 0c0-.828 0-1.546.039-2.158l14.423 14.423a9 9 0 0 1-.06.632c-.103.764-.325 1.426-.854 1.955s-1.19.751-1.955.854c-.73.098-1.656.098-2.79.098h-3.107c-1.132 0-2.058 0-2.789-.098-.764-.103-1.426-.325-1.955-.854s-.75-1.19-.854-1.955c-.098-.73-.098-1.657-.098-2.79zM12 18.5a1 1 0 1 0 0 2h.01a1 1 0 1 0 0-2z" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M1.543 1.543a1 1 0 0 1 1.414 0l19.5 19.5a1 1 0 1 1-1.414 1.414l-19.5-19.5a1 1 0 0 1 0-1.414" clipRule="evenodd" /></Svg>;
+export default PhoneOff02Icon;

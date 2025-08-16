@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const ChartIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M1 21.5a1 1 0 0 1 1-1h20a1 1 0 1 1 0 2H2a1 1 0 0 1-1-1m16-6a1 1 0 0 1 1-1h.009a1 1 0 1 1 0 2H18a1 1 0 0 1-1-1m0 3a1 1 0 0 1 1-1h.009a1 1 0 1 1 0 2H18a1 1 0 0 1-1-1m-12-9a1 1 0 0 1 1-1h.009a1 1 0 1 1 0 2H6a1 1 0 0 1-1-1m0 3a1 1 0 0 1 1-1h.009a1 1 0 1 1 0 2H6a1 1 0 0 1-1-1m0 3a1 1 0 0 1 1-1h.009a1 1 0 1 1 0 2H6a1 1 0 0 1-1-1m0 3a1 1 0 0 1 1-1h.009a1 1 0 1 1 0 2H6a1 1 0 0 1-1-1" clipRule="evenodd" /><path fill="#141b34" d="M3 4.5a3 3 0 1 1 5.978.366l6.951 3.463a3 3 0 1 1-.905 1.784L8.087 6.656A3 3 0 0 1 3 4.5" /></svg>;
+export default ChartIcon;

@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const LimitOrderIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M2 7a1 1 0 0 1 1-1h2.5a1 1 0 0 1 .707.293l4.088 4.088a4 4 0 1 1-1.543 1.285L5.085 8H3a1 1 0 0 1-1-1m10 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4m10 1.99a1 1 0 1 0-2 0V14a1 1 0 1 0 2 0zM19 14a1 1 0 1 0-2 0v.01a1 1 0 1 0 2 0zM3 13a1 1 0 0 1 1 1v.01a1 1 0 1 1-2 0V14a1 1 0 0 1 1-1m3 .01a1 1 0 0 1 1 1v.01a1 1 0 1 1-2 0v-.01a1 1 0 0 1 1-1m7 .98a1 1 0 1 0-2 0V14a1 1 0 1 0 2 0z" clipRule="evenodd" /></svg>;
+export default LimitOrderIcon;

@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const Tree03Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M12 1.25A6.75 6.75 0 0 0 5.25 8v4a6.75 6.75 0 0 0 6 6.709V13.31l-2.28-2.28a.75.75 0 1 1 1.06-1.061l1.22 1.22V9a.75.75 0 0 1 1.5 0v4.19l1.22-1.22a.75.75 0 1 1 1.06 1.06l-2.28 2.28v3.399a6.75 6.75 0 0 0 6-6.709V8A6.75 6.75 0 0 0 12 1.25m-.75 17.459v2.541H10a.75.75 0 1 0 0 1.5h4a.75.75 0 0 0 0-1.5h-1.25v-2.54a6.8 6.8 0 0 1-1.5 0" clipRule="evenodd" /></svg>;
+export default Tree03Icon;

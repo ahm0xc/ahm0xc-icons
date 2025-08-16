@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const MoreVerticalCircle01Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M12 5a.5.5 0 1 1 0-1 .5.5 0 0 1 0 1m-2.5-.5a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m2.5 8a.5.5 0 1 1 0-1 .5.5 0 0 1 0 1M9.5 12a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m2.5 8a.5.5 0 1 1 0-1 .5.5 0 0 1 0 1m-2.5-.5a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0" clipRule="evenodd" /></svg>;
+export default MoreVerticalCircle01Icon;

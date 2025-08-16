@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const CheckmarkCircle01Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M12 22.75C6.063 22.75 1.25 17.937 1.25 12S6.063 1.25 12 1.25 22.75 6.063 22.75 12 17.937 22.75 12 22.75m4.48-13.372a1 1 0 0 0-.96-1.755c-1.828 1-3.34 2.93-4.357 4.487-.376.575-.697 1.12-.954 1.581a9 9 0 0 0-.689-.602 10 10 0 0 0-.71-.512l-.314-.195a1 1 0 0 0-.992 1.737l.21.131c.144.094.344.232.566.408.458.362.951.836 1.262 1.356a1 1 0 0 0 1.768-.098l.098-.206a25 25 0 0 1 1.43-2.507c.983-1.505 2.27-3.075 3.642-3.825" clipRule="evenodd" /></Svg>;
+export default CheckmarkCircle01Icon;

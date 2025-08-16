@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const LessThanCircleIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M12 1.25C6.063 1.25 1.25 6.063 1.25 12S6.063 22.75 12 22.75 22.75 17.937 22.75 12 17.937 1.25 12 1.25m2.672 7.49a1 1 0 0 0-1.344-1.48l-3.332 3.02a4.4 4.4 0 0 0-.647.699C9.166 11.239 9 11.58 9 12s.166.762.349 1.021c.176.251.409.484.647.7l3.332 3.02a1 1 0 0 0 1.344-1.482l-3.333-3.02a4 4 0 0 1-.246-.239c.058-.062.137-.14.246-.239z" clipRule="evenodd" /></svg>;
+export default LessThanCircleIcon;

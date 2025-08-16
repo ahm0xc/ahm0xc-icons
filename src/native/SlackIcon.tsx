@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const SlackIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M14.75 1.25a2.5 2.5 0 0 0-2.5 2.5v5.5a2.5 2.5 0 0 0 5 0v-5.5a2.5 2.5 0 0 0-2.5-2.5m-5.5 11a2.5 2.5 0 0 0-2.5 2.5v5.5a2.5 2.5 0 0 0 5 0v-5.5a2.5 2.5 0 0 0-2.5-2.5m5.5 0a2.5 2.5 0 0 0 0 5h5.5a2.5 2.5 0 0 0 0-5zm-11-5.5a2.5 2.5 0 0 0 0 5h5.5a2.5 2.5 0 0 0 0-5zm5-5.5a2.5 2.5 0 0 0 0 5h1.75a.75.75 0 0 0 .75-.75V3.75a2.5 2.5 0 0 0-2.5-2.5m4.75 16.5a.75.75 0 0 0-.75.75v1.75a2.5 2.5 0 1 0 2.5-2.5zm6.75-11.5a2.5 2.5 0 0 0-2.5 2.5v1.75a.75.75 0 0 0 .75.75h1.75a2.5 2.5 0 0 0 0-5m-16.5 6.5a2.5 2.5 0 1 0 2.5 2.5V13.5a.75.75 0 0 0-.75-.75z" /></Svg>;
+export default SlackIcon;

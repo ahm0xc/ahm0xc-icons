@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const LeftToRightListStarIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M11 5.5a1 1 0 0 1 1-1h9a1 1 0 1 1 0 2h-9a1 1 0 0 1-1-1m0 6.5a1 1 0 0 1 1-1h9a1 1 0 1 1 0 2h-9a1 1 0 0 1-1-1m0 6.5a1 1 0 0 1 1-1h9a1 1 0 1 1 0 2h-9a1 1 0 0 1-1-1M3.538 2.136a1 1 0 0 1 1.367.36l.595 1.02.595-1.02a1 1 0 0 1 1.727 1.008l-.581.996H8a1 1 0 1 1 0 2h-.759l.581.996a1 1 0 1 1-1.727 1.008L5.5 7.484l-.595 1.02a1 1 0 0 1-1.727-1.008l.581-.996H3a1 1 0 0 1 0-2h.759l-.581-.996a1 1 0 0 1 .36-1.368m0 13a1 1 0 0 1 1.367.36l.595 1.02.595-1.02a1 1 0 0 1 1.727 1.008l-.581.996H8a1 1 0 1 1 0 2h-.759l.581.996a1 1 0 0 1-1.727 1.008l-.595-1.02-.595 1.02a1 1 0 0 1-1.727-1.008l.581-.996H3a1 1 0 1 1 0-2h.759l-.581-.996a1 1 0 0 1 .36-1.368" clipRule="evenodd" /></Svg>;
+export default LeftToRightListStarIcon;

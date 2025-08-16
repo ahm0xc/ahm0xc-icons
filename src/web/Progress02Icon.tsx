@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const Progress02Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M12 1.25C6.063 1.25 1.25 6.063 1.25 12S6.063 22.75 12 22.75 22.75 17.937 22.75 12 17.937 1.25 12 1.25m7.483 10.25A.475.475 0 0 1 19 12h-6.5a.5.5 0 0 1-.5-.5V5c0-.276.224-.502.5-.483a7.5 7.5 0 0 1 6.983 6.983" clipRule="evenodd" /></svg>;
+export default Progress02Icon;

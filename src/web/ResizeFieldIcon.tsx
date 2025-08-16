@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const ResizeFieldIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M18.707 5.293a1 1 0 0 1 0 1.414l-12 12a1 1 0 0 1-1.414-1.414l12-12a1 1 0 0 1 1.414 0m0 5a1 1 0 0 1 0 1.414l-7 7a1 1 0 1 1-1.414-1.414l7-7a1 1 0 0 1 1.414 0m0 5a1 1 0 0 1 0 1.414l-2 2a1 1 0 1 1-1.414-1.414l2-2a1 1 0 0 1 1.414 0" clipRule="evenodd" /></svg>;
+export default ResizeFieldIcon;

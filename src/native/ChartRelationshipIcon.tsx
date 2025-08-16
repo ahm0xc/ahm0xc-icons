@@ -1,0 +1,4 @@
+import Svg, { Path, Circle } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const ChartRelationshipIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M18.5 5.5h-9a1 1 0 0 1 0-2h9a1 1 0 1 1 0 2M7.793 7.793a1 1 0 0 1 1.414 0l6.5 6.5a1 1 0 0 1-1.414 1.414l-6.5-6.5a1 1 0 0 1 0-1.414M4.5 7.5a1 1 0 0 1 1 1v11a1 1 0 1 1-2 0v-11a1 1 0 0 1 1-1" clipRule="evenodd" /><Circle cx={5.944} cy={5.944} r={4.444} fill="#141b34" /><Path fill="#141b34" d="M7 20a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" /><Circle cx={16} cy={16} r={2.5} fill="#141b34" /><Path fill="#141b34" d="M22.5 4.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" /></Svg>;
+export default ChartRelationshipIcon;

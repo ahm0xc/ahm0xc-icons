@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const More02Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M2 19.5a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m7.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m7.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0M2 4.5a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m7.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m7.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0M2 12a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m7.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m7.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0" clipRule="evenodd" /></Svg>;
+export default More02Icon;

@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const Heading04Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M3 4a1 1 0 0 1 1 1v14a1 1 0 1 1-2 0V5a1 1 0 0 1 1-1m10 0a1 1 0 0 1 1 1v14a1 1 0 1 1-2 0V5a1 1 0 0 1 1-1m4 6a1 1 0 0 1 1 1v3h2v-3a1 1 0 1 1 2 0v8a1 1 0 1 1-2 0v-3h-3a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M2 12a1 1 0 0 1 1-1h10a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1" clipRule="evenodd" /></Svg>;
+export default Heading04Icon;

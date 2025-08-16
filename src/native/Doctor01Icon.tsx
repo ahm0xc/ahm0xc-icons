@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const Doctor01Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M7.75 5.5a4.25 4.25 0 0 1 8.5 0v1a4.25 4.25 0 0 1-8.5 0z" /><Path fill="#141b34" fillRule="evenodd" d="M10 12.25a.75.75 0 0 1 .53.22L12 13.94l1.47-1.47a.75.75 0 0 1 .53-.22q.66-.001 1.25.004v5.697a1.5 1.5 0 1 0 1.5 0v-5.648q.344.024.642.063c.9.122 1.658.38 2.26.982s.86 1.36.982 2.26c.116.867.116 1.97.116 3.337V22a.75.75 0 0 1-.75.75H4a.75.75 0 0 1-.75-.75v-3.055c0-1.367 0-2.47.117-3.337.12-.9.38-1.658.981-2.26.602-.602 1.36-.86 2.26-.982q.508-.066 1.142-.09v4.078a2.75 2.75 0 0 0-2 2.646v1a.75.75 0 0 0 1.5 0v-1a1.25 1.25 0 1 1 2.5 0v1a.75.75 0 0 0 1.5 0v-1a2.75 2.75 0 0 0-2-2.646V12.25z" clipRule="evenodd" /></Svg>;
+export default Doctor01Icon;

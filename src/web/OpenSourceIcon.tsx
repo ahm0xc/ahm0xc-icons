@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const OpenSourceIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" d="M1.25 12.5C1.25 6.563 6.063 1.75 12 1.75S22.75 6.563 22.75 12.5a10.75 10.75 0 0 1-6.058 9.675.75.75 0 0 1-1.03-.412l-2.125-5.685a.75.75 0 0 1 .282-.884 3.25 3.25 0 1 0-3.638 0 .75.75 0 0 1 .282.884l-2.125 5.685a.75.75 0 0 1-1.03.412A10.75 10.75 0 0 1 1.25 12.5" /></svg>;
+export default OpenSourceIcon;

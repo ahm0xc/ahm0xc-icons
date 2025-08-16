@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const EditOff03Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M2.543 2.543a1 1 0 0 1 1.414 0l17.5 17.5a1 1 0 1 1-1.414 1.414l-17.5-17.5a1 1 0 0 1 0-1.414" clipRule="evenodd" /><Path fill="#141b34" d="M8.993 8.993 4.358 13.63a4.7 4.7 0 0 0-1.316 2.557l-.782 4.69a.75.75 0 0 0 .863.864l4.691-.782a4.7 4.7 0 0 0 2.557-1.316l4.636-4.635zm7.782 4.246 1.701-1.702-6.013-6.013-1.702 1.702zM14.937 3.05a2.73 2.73 0 0 1 3.862 0L20.95 5.2a2.73 2.73 0 0 1 0 3.863l-1.413 1.413-6.013-6.013z" /></Svg>;
+export default EditOff03Icon;

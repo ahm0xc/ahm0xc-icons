@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const NotificationBubbleIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M12 1.746c.766 0 1.512.087 2.23.246a5.5 5.5 0 1 0 7.772 7.772c.16.72.248 1.465.248 2.232 0 5.661-4.59 10.25-10.25 10.25-1.673 0-3.255-.402-4.651-1.114l-.277-.147c-.357-.196-.873-.224-1.205-.156l-2.63.876a.75.75 0 0 1-.949-.948l.877-2.631c.058-.284.056-.74-.08-1.05l-.076-.155a10.2 10.2 0 0 1-1.259-4.925c0-5.66 4.59-10.25 10.25-10.25m6 0a4.25 4.25 0 1 1 0 8.5 4.25 4.25 0 0 1 0-8.5" /></Svg>;
+export default NotificationBubbleIcon;

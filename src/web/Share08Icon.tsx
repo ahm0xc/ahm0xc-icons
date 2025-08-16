@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const Share08Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M14.25 6.5a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0m-12 5.5a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0m12 5.5a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0" clipRule="evenodd" /><path fill="#141b34" fillRule="evenodd" d="m15.647 8.66-6.5 3-.838-1.817 6.5-3zm-6.5 3.684 6.5 3-.838 1.815-6.5-3z" clipRule="evenodd" /></svg>;
+export default Share08Icon;

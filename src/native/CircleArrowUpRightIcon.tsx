@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const CircleArrowUpRightIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M12 1.25c5.937 0 10.75 4.813 10.75 10.75S17.937 22.75 12 22.75 1.25 17.937 1.25 12 6.063 1.25 12 1.25M10 8a1 1 0 0 0 0 2h2q.325 0 .581.004l-4.288 4.289a1 1 0 1 0 1.414 1.414l4.288-4.289Q14 11.675 14 12v2a1 1 0 1 0 2 0v-2c0-.679.003-1.289-.063-1.78-.062-.454-.194-.918-.518-1.32l-.151-.168c-.437-.436-.97-.599-1.489-.669C13.29 7.998 12.68 8 12 8z" /></Svg>;
+export default CircleArrowUpRightIcon;

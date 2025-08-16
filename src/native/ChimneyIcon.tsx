@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const ChimneyIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M5.75 8.927c0-.926.751-1.677 1.678-1.677h5.145c.926 0 1.677.751 1.677 1.677 0 2.653.29 5.297.866 7.886l1.116 5.024a.75.75 0 0 1-.732.913h-11a.75.75 0 0 1-.732-.913l1.116-5.024a36.4 36.4 0 0 0 .866-7.886" /><Path fill="#141b34" fillRule="evenodd" d="M2.25 22a.75.75 0 0 1 .75-.75h14a.75.75 0 0 1 0 1.5H3a.75.75 0 0 1-.75-.75m7-17A3.75 3.75 0 0 1 13 1.25h4a.75.75 0 0 1 0 1.5h-4A2.25 2.25 0 0 0 10.75 5a.75.75 0 0 1-1.5 0m10-3a.75.75 0 0 1 .75-.75h1a.75.75 0 0 1 0 1.5h-1a.75.75 0 0 1-.75-.75" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M12.25 5a.75.75 0 0 1 .75-.75h6a.75.75 0 0 1 0 1.5h-6a.75.75 0 0 1-.75-.75" clipRule="evenodd" /></Svg>;
+export default ChimneyIcon;

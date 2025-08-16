@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const DivideSignCircleIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M1.25 12C1.25 6.063 6.063 1.25 12 1.25S22.75 6.063 22.75 12 17.937 22.75 12 22.75 1.25 17.937 1.25 12m9-4a1.75 1.75 0 1 1 3.5 0 1.75 1.75 0 0 1-3.5 0m0 8a1.75 1.75 0 1 1 3.5 0 1.75 1.75 0 0 1-3.5 0M7 11a1 1 0 1 0 0 2h10a1 1 0 1 0 0-2z" clipRule="evenodd" /></svg>;
+export default DivideSignCircleIcon;

@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const Sushi02Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M15 3.25a5.75 5.75 0 1 1 0 11.5 5.75 5.75 0 0 1 0-11.5M16.25 9a1.25 1.25 0 1 0-2.5 0 1.25 1.25 0 0 0 2.5 0M15 6.25a2.75 2.75 0 1 1 0 5.5 2.75 2.75 0 0 1 0-5.5" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M11.765 1.036a1 1 0 0 0-1.23.7l-3.962 14.41a1 1 0 0 0 1.929.53l3.963-14.412a1 1 0 0 0-.7-1.229m-4.675 17a1 1 0 0 0-1.23.7l-.824 3a1 1 0 0 0 1.928.53l.825-3a1 1 0 0 0-.7-1.23" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M22.964 12.235a1 1 0 0 0-1.23-.699l-20 5.5a1 1 0 0 0 .53 1.928l20-5.5a1 1 0 0 0 .7-1.229" clipRule="evenodd" /></Svg>;
+export default Sushi02Icon;

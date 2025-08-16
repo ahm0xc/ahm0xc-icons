@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const WaterfallUp02Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M1 21a1 1 0 0 1 1-1h20a1 1 0 1 1 0 2H2a1 1 0 0 1-1-1m3-2a1 1 0 0 1-1-1v-3a1 1 0 1 1 2 0v3a1 1 0 0 1-1 1m4-4a1 1 0 0 1-1-1V9a1 1 0 1 1 2 0v5a1 1 0 0 1-1 1m4-3a1 1 0 0 1-1-1V9a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1m4 0a1 1 0 0 1-1-1V5a1 1 0 1 1 2 0v6a1 1 0 0 1-1 1m4-6a1 1 0 0 1-1-1V3a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1" clipRule="evenodd" /></svg>;
+export default WaterfallUp02Icon;

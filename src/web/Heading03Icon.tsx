@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const Heading03Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M3 4a1 1 0 0 1 1 1v14a1 1 0 1 1-2 0V5a1 1 0 0 1 1-1m10 0a1 1 0 0 1 1 1v14a1 1 0 1 1-2 0V5a1 1 0 0 1 1-1m6 8a1 1 0 0 0-1 1 1 1 0 1 1-2 0 3 3 0 1 1 5.236 2A3 3 0 1 1 16 17a1 1 0 1 1 2 0 1 1 0 1 0 1-1 1 1 0 1 1 0-2 1 1 0 1 0 0-2" clipRule="evenodd" /><path fill="#141b34" fillRule="evenodd" d="M2 12a1 1 0 0 1 1-1h10a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1" clipRule="evenodd" /></svg>;
+export default Heading03Icon;

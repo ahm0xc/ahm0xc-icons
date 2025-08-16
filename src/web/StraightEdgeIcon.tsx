@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const StraightEdgeIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M18.208 5.793a1 1 0 0 1 0 1.414l-4 4a1 1 0 0 1-1.414-1.414l4-4a1 1 0 0 1 1.414 0m-7 7a1 1 0 0 1 0 1.414l-4 4a1 1 0 1 1-1.415-1.413l4-4.001a1 1 0 0 1 1.415 0" clipRule="evenodd" /><path fill="#141b34" d="M9.25 12a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m7-7a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m-14 14a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0" /></svg>;
+export default StraightEdgeIcon;

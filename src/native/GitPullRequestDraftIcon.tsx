@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const GitPullRequestDraftIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M6 7a1 1 0 0 1 1 1v8a1 1 0 1 1-2 0V8a1 1 0 0 1 1-1" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M3.25 18a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m0-12a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m12 12a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0M16.5 6A1.5 1.5 0 0 1 18 4.5h.009a1.5 1.5 0 0 1 0 3H18A1.5 1.5 0 0 1 16.5 6m0 5A1.5 1.5 0 0 1 18 9.5h.009a1.5 1.5 0 0 1 0 3H18a1.5 1.5 0 0 1-1.5-1.5" clipRule="evenodd" /></Svg>;
+export default GitPullRequestDraftIcon;

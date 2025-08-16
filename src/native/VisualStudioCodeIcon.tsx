@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const VisualStudioCodeIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M22 5.148v13.705a1 1 0 0 1-.589.912L16.664 21.9a.714.714 0 0 1-.85-.092L2.314 9.206a1 1 0 0 1-.023-1.436l.65-.652a.995.995 0 0 1 1.31-.088l12.764 9.47v-9l-5.293 3.88-3.231-2.369 7.321-6.82a.715.715 0 0 1 .851-.091l4.747 2.135a1 1 0 0 1 .59.913M2.942 16.882l-.65-.652c-.398-.4-.388-1.05.023-1.436l2.239-2.107 2.388 2.224-2.69 2.059a.995.995 0 0 1-1.31-.088" /></Svg>;
+export default VisualStudioCodeIcon;

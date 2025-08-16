@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const DirectionRight02Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M13.715 3.25c.915 0 1.609-.002 2.228.293.618.294 1.06.832 1.645 1.546.27.33.904 1.101 1.075 1.372.189.297.337.633.337 1.039s-.148.742-.337 1.039c-.171.27-.804 1.042-1.075 1.372-.586.714-1.027 1.252-1.645 1.546-.62.294-1.313.294-2.228.293h-6.01c-.433 0-.83 0-1.152-.043-.356-.048-.731-.16-1.04-.47s-.422-.684-.47-1.04C5 9.874 5 9.477 5 9.045v-3.09c0-.433 0-.83.043-1.152.048-.356.16-.731.47-1.04s.684-.422 1.04-.47c.323-.043.72-.043 1.152-.043z" /><Path fill="#141b34" fillRule="evenodd" d="M10 2a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1m0 8a1 1 0 0 1 1 1v9h3a1 1 0 1 1 0 2H6a1 1 0 1 1 0-2h3v-9a1 1 0 0 1 1-1" clipRule="evenodd" /></Svg>;
+export default DirectionRight02Icon;

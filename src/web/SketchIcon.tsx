@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const SketchIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="m17.634 3.262-5.5-1a.8.8 0 0 0-.268 0l-5.5 1a.75.75 0 0 0-.446.263l-4.5 5.5a.75.75 0 0 0 .014.967l10 11.5a.75.75 0 0 0 1.132 0l10-11.5a.75.75 0 0 0 .015-.967l-4.5-5.5a.75.75 0 0 0-.447-.263M7.5 8 6 5l.179 3.75L2.5 9.5l4.008.75L11 18.5l-2.856-8.25h7.712L13 18.5l4.492-8.25L21.5 9.5l-3.679-.75L18 5l-1.5 3-3.781-4.066 2.758 4.816H8.523l2.758-4.816z" clipRule="evenodd" /></svg>;
+export default SketchIcon;

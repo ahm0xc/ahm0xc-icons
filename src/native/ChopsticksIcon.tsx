@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const ChopsticksIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="m16.91 3.054-.727-.73a1.07 1.07 0 0 0-1.554.025l-2.321 2.583 2.139 2.138 2.476-2.49a1.083 1.083 0 0 0-.013-1.526m-3.521 5.079L11.304 6.05 1.771 16.661a1.085 1.085 0 0 0 .05 1.487l.037.038a1.07 1.07 0 0 0 1.518.013zm3.006 1.92 2.084 2.085-10.562 9.59a1.07 1.07 0 0 1-1.48-.05l-.038-.038a1.083 1.083 0 0 1-.013-1.526zm3.195 1.075L17.453 8.99l2.481-2.495a1.07 1.07 0 0 1 1.519.014l.726.73c.438.44.427 1.153-.025 1.563z" /></Svg>;
+export default ChopsticksIcon;

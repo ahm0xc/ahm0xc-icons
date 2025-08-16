@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const CancelCircleIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" d="M12 1.25c5.937 0 10.75 4.813 10.75 10.75S17.937 22.75 12 22.75 1.25 17.937 1.25 12 6.063 1.25 12 1.25M9.63 8.225A1 1 0 0 0 8.226 9.63l.068.076L10.586 12l-2.292 2.293a1 1 0 0 0 1.414 1.414L12 13.414l2.292 2.293.076.068a1 1 0 0 0 1.407-1.406l-.069-.076L13.413 12l2.294-2.293.068-.076a1 1 0 0 0-1.406-1.406l-.076.068L12 10.586 9.707 8.293z" /></svg>;
+export default CancelCircleIcon;

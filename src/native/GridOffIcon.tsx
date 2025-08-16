@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const GridOffIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M6 21V7a1 1 0 0 1 2 0v14a1 1 0 1 1-2 0" /><Path fill="#141b34" d="M3 16h14a1 1 0 0 1 .102 1.995L17 18H3a1 1 0 1 1 0-2" /><Path fill="#141b34" d="M2.293 2.293a1 1 0 0 1 1.338-.068l.076.068 18 18 .068.076a1 1 0 0 1-1.406 1.406l-.076-.068-18-18-.068-.076a1 1 0 0 1 .068-1.338" /><Path fill="#141b34" d="M16 21v-4a1 1 0 1 1 2 0v4a1 1 0 1 1-2 0m0-8V8h-5a1 1 0 1 1 0-2h5V3a1 1 0 1 1 2 0v3h3l.102.005a1 1 0 0 1 0 1.99L21 8h-3v5a1 1 0 1 1-2 0M7 6l.103.005a1 1 0 0 1 0 1.99L7 8H3a1 1 0 0 1 0-2z" /></Svg>;
+export default GridOffIcon;

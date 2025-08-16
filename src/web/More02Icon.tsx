@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const More02Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M2 19.5a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m7.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m7.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0M2 4.5a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m7.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m7.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0M2 12a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m7.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m7.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0" clipRule="evenodd" /></svg>;
+export default More02Icon;

@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const BarChartHorizontalIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M3 3a1 1 0 0 1 1 1v10c0 1.443.002 2.424.1 3.159.096.706.263 1.033.486 1.255.222.223.55.39 1.255.485C6.576 18.998 7.558 19 9 19h12a1 1 0 1 1 0 2H8.93c-1.355 0-2.471 0-3.355-.119-.928-.125-1.747-.396-2.403-1.053-.657-.656-.929-1.475-1.053-2.403-.12-.884-.119-2-.119-3.354V4a1 1 0 0 1 1-1" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M6 16a1 1 0 0 1 1-1h9a1 1 0 1 1 0 2H7a1 1 0 0 1-1-1m0-4a1 1 0 0 1 1-1h13a1 1 0 1 1 0 2H7a1 1 0 0 1-1-1m0-4a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2H7a1 1 0 0 1-1-1" clipRule="evenodd" /></Svg>;
+export default BarChartHorizontalIcon;

@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const StepIntoIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M4 5c1.914 0 3.249.002 4.256.138.978.131 1.496.372 1.865.74.37.37.61.888.742 1.866C10.998 8.751 11 10.086 11 12v1.25H9a.75.75 0 0 0-.568 1.24l1.617 1.875c.306.356.585.68.841.907.277.245.636.478 1.11.478s.833-.233 1.11-.479c.257-.227.535-.55.841-.906l1.617-1.875A.75.75 0 0 0 15 13.25h-2v-1.323c0-1.824 0-3.293-.155-4.45-.162-1.2-.507-2.21-1.31-3.013-.802-.802-1.813-1.147-3.013-1.309C7.366 3 5.897 3 4.073 3H3a1 1 0 0 0 0 2z" /><Path fill="#141b34" fillRule="evenodd" d="M2 20a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1m12 0a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2h-6a1 1 0 0 1-1-1" clipRule="evenodd" /></Svg>;
+export default StepIntoIcon;

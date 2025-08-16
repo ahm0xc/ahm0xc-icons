@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const SignalLow01Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M5.941 4.25c-.81 0-1.497 0-2.016.072-.524.073-1.122.25-1.454.825q-.078.136-.132.282c-.226.614.008 1.19.276 1.65s.696 1.01 1.203 1.661l.806 1.034c.123.16.25.321.374.46V19a1 1 0 1 0 2 0v-8.766c.125-.138.252-.3.376-.46l.805-1.034c.507-.652.935-1.202 1.203-1.661.269-.46.502-1.036.276-1.65a2 2 0 0 0-.132-.282c-.331-.575-.93-.752-1.453-.825-.52-.072-1.207-.072-2.017-.072z" /><Path fill="#141b34" fillRule="evenodd" d="M10 12a1 1 0 0 1 1 1v6a1 1 0 1 1-2 0v-6a1 1 0 0 1 1-1m2 7a1 1 0 0 1 1-1h1a1 1 0 1 1 0 2h-1a1 1 0 0 1-1-1m4 0a1 1 0 0 1 1-1h1a1 1 0 1 1 0 2h-1a1 1 0 0 1-1-1m4 0a1 1 0 0 1 1-1h1a1 1 0 1 1 0 2h-1a1 1 0 0 1-1-1" clipRule="evenodd" /></Svg>;
+export default SignalLow01Icon;

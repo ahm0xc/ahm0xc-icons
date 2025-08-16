@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const InequalityCircle02Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M12 1.25c5.937 0 10.75 4.813 10.75 10.75S17.937 22.75 12 22.75 1.25 17.937 1.25 12 6.063 1.25 12 1.25m-2.661 6.5a1 1 0 1 1 1.322-1.5l5.839 5.146.012.011c.511.466.604 1.152.356 1.698A1.54 1.54 0 0 1 15.45 14H8a1 1 0 1 1 0-2h6.16zM16 16a1 1 0 1 1 0 2H8a1 1 0 1 1 0-2z" clipRule="evenodd" /></svg>;
+export default InequalityCircle02Icon;

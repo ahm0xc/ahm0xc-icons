@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const Link05Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M7 8a4 4 0 1 0 0 8h3a1 1 0 1 1 0 2H7A6 6 0 0 1 7 6h3a1 1 0 1 1 0 2zm6-1a1 1 0 0 1 1-1h3a6 6 0 0 1 0 12h-3a1 1 0 1 1 0-2h3a4 4 0 0 0 0-8h-3a1 1 0 0 1-1-1" clipRule="evenodd" /><path fill="#141b34" fillRule="evenodd" d="M8 12a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2H9a1 1 0 0 1-1-1" clipRule="evenodd" /></svg>;
+export default Link05Icon;

@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const CottageIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M2 20.75a1 1 0 0 1 1-1h18a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M3.25 11a8.75 8.75 0 0 1 17.5 0v10a.75.75 0 0 1-.75.75H4a.75.75 0 0 1-.75-.75zM9 21.75a.75.75 0 0 1-.75-.75v-4c0-1.054.309-2.01.984-2.706.68-.7 1.642-1.044 2.766-1.044s2.086.345 2.765 1.044c.676.695.985 1.652.985 2.706v4a.75.75 0 0 1-1.5 0v-4c0-.768-.221-1.312-.56-1.66-.336-.346-.874-.59-1.69-.59s-1.354.244-1.69.59c-.339.348-.56.892-.56 1.66v4a.75.75 0 0 1-.75.75M12 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4" clipRule="evenodd" /></Svg>;
+export default CottageIcon;

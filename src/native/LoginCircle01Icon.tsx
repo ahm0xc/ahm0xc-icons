@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const LoginCircle01Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M12 1.25C6.063 1.25 1.25 6.063 1.25 12S6.063 22.75 12 22.75 22.75 17.937 22.75 12 17.937 1.25 12 1.25m5 10.756a1 1 0 0 1-1 1h-4.5v.582c0 .176 0 .392-.022.568v.003c-.016.127-.088.703-.653.977-.567.275-1.067-.027-1.176-.092l-.468-.34c-.376-.294-.89-.7-1.281-1.08a4.4 4.4 0 0 1-.556-.638C7.204 12.781 7 12.431 7 12s.203-.78.344-.986c.16-.231.36-.448.556-.638.39-.38.905-.786 1.28-1.08l.47-.34c.108-.065.608-.367 1.175-.092.565.274.637.85.653.977v.003c.022.176.022.392.022.568v.594H16a1 1 0 0 1 1 1" clipRule="evenodd" /></Svg>;
+export default LoginCircle01Icon;

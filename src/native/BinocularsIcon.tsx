@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const BinocularsIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M16.76 3.25c-1.702 0-3.08 1.402-3.007 3.106L14.25 16.5a4.25 4.25 0 1 0 8.314-1.247L19.65 5.394a3.01 3.01 0 0 0-2.89-2.144M15.75 16.5a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m-6 0 .498-10.137v-.007C10.32 4.652 8.942 3.25 7.24 3.25a3.01 3.01 0 0 0-2.889 2.144l-2.915 9.86A4.25 4.25 0 1 0 9.75 16.5m-7 0a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0" clipRule="evenodd" /><Path fill="#141b34" d="m14.58 7.5.42 9H9l.5-9z" /></Svg>;
+export default BinocularsIcon;

@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const MoreHorizontalIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M10.246 12c0-.966.783-1.75 1.75-1.75h.009a1.75 1.75 0 1 1 0 3.5h-.01a1.75 1.75 0 0 1-1.75-1.75m6.005 0c0-.966.783-1.75 1.75-1.75h.009a1.75 1.75 0 1 1 0 3.5h-.01A1.75 1.75 0 0 1 16.25 12m-12 0c0-.966.783-1.75 1.75-1.75h.009a1.75 1.75 0 1 1 0 3.5h-.01A1.75 1.75 0 0 1 4.25 12" clipRule="evenodd" /></svg>;
+export default MoreHorizontalIcon;

@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const UserWarning03Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M6.75 7a4.75 4.75 0 1 1 9.5 0 4.75 4.75 0 0 1-9.5 0m-3 12a5.75 5.75 0 0 1 5.75-5.75h4A5.75 5.75 0 0 1 19.25 19a2.75 2.75 0 0 1-2.75 2.75h-10A2.75 2.75 0 0 1 3.75 19" /><Path fill="#141b34" fillRule="evenodd" d="M19.25 4.75a1 1 0 0 1 1 1v4a1 1 0 1 1-2 0v-4a1 1 0 0 1 1-1m0 7a1 1 0 0 1 1 1v.01a1 1 0 1 1-2 0v-.01a1 1 0 0 1 1-1" clipRule="evenodd" /></Svg>;
+export default UserWarning03Icon;

@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const CircleArrowDownRightIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" d="M12 1.25c5.937 0 10.75 4.813 10.75 10.75S17.937 22.75 12 22.75 1.25 17.937 1.25 12 6.063 1.25 12 1.25M9.707 8.293a1 1 0 1 0-1.414 1.414l4.288 4.29L12 14h-2a1 1 0 1 0 0 2h2c.679 0 1.289.003 1.78-.063.519-.07 1.051-.233 1.488-.67l.15-.167c.325-.402.457-.866.519-1.32.066-.491.063-1.101.063-1.78v-2a1 1 0 1 0-2 0v2l-.005.582z" /></svg>;
+export default CircleArrowDownRightIcon;

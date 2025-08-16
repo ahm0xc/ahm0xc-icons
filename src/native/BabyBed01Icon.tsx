@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const BabyBed01Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M8 6a1 1 0 0 1 1 1v8a1 1 0 1 1-2 0V7a1 1 0 0 1 1-1m4 0a1 1 0 0 1 1 1v8a1 1 0 1 1-2 0V7a1 1 0 0 1 1-1m4 0a1 1 0 0 1 1 1v8a1 1 0 1 1-2 0V7a1 1 0 0 1 1-1M1 4a1 1 0 0 1 1-1 3 3 0 0 1 3 3v14a1 1 0 1 1-2 0V6a1 1 0 0 0-1-1 1 1 0 0 1-1-1m18 2a3 3 0 0 1 3-3 1 1 0 1 1 0 2 1 1 0 0 0-1 1v14a1 1 0 1 1-2 0z" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M3 7a1 1 0 0 1 1-1h16a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1" clipRule="evenodd" /><Path fill="#141b34" d="M3 15a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z" /></Svg>;
+export default BabyBed01Icon;

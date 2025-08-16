@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const CoinsSwapIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M1.25 16a6.75 6.75 0 1 1 13.5 0 6.75 6.75 0 0 1-13.5 0" /><Path fill="#141b34" d="M16 1.25a6.75 6.75 0 0 1 .683 13.466c-.236.024-.354.035-.446-.032s-.12-.196-.177-.455A8.26 8.26 0 0 0 9.77 7.94c-.258-.056-.387-.084-.454-.177s-.056-.21-.032-.445A6.75 6.75 0 0 1 16 1.25" /><Path fill="#141b34" fillRule="evenodd" d="m5.774 4.242.792.952a.75.75 0 0 0 1.248-.144l.857-1.715A.75.75 0 0 0 8 2.25 6.747 6.747 0 0 0 1.25 9a.75.75 0 0 0 1.5 0 5.25 5.25 0 0 1 3.024-4.758m12.452 15.516-.792-.952a.75.75 0 0 0-1.248.144l-.857 1.715A.75.75 0 0 0 16 21.75 6.747 6.747 0 0 0 22.75 15a.75.75 0 0 0-1.5 0 5.25 5.25 0 0 1-3.024 4.758" clipRule="evenodd" /></Svg>;
+export default CoinsSwapIcon;

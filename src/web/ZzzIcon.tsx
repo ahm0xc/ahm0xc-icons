@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const ZzzIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M3 4a1 1 0 0 1 1-1h7a1 1 0 0 1 .753 1.659L6.203 11H11a1 1 0 1 1 0 2H4a1 1 0 0 1-.753-1.658L8.797 5H4a1 1 0 0 1-1-1m3 13a1 1 0 1 1 0-2h4a1 1 0 0 1 .707 1.707L8.414 19H10a1 1 0 1 1 0 2H6a1 1 0 0 1-.707-1.707L7.586 17zm7-8a1 1 0 0 0 1 1h3.586l-4.293 4.293A1 1 0 0 0 14 16h6a1 1 0 1 0 0-2h-3.586l4.293-4.293A1 1 0 0 0 20 8h-6a1 1 0 0 0-1 1" clipRule="evenodd" /></svg>;
+export default ZzzIcon;

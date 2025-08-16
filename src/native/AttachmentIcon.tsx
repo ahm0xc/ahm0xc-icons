@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const AttachmentIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M9.574 4.2A3.89 3.89 0 0 0 5.69 8.1v5.363c0 3.5 2.825 6.337 6.309 6.337s6.309-2.837 6.309-6.337V12c0-.538.434-.975.97-.975.537 0 .971.437.971.975v1.463c0 4.577-3.694 8.287-8.25 8.287s-8.25-3.71-8.25-8.287V8.1c0-3.23 2.607-5.85 5.824-5.85s5.823 2.62 5.823 5.85v5.363A3.405 3.405 0 0 1 12 16.875a3.405 3.405 0 0 1-3.397-3.412v-3.9c0-.539.434-.976.97-.976.537 0 .971.437.971.975v3.9A1.46 1.46 0 0 0 12 14.926a1.46 1.46 0 0 0 1.456-1.463V8.1c0-2.154-1.738-3.9-3.882-3.9" clipRule="evenodd" /></Svg>;
+export default AttachmentIcon;

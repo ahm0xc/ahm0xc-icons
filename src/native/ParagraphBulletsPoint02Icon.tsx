@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const ParagraphBulletsPoint02Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M13.75 4a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2h-6a1 1 0 0 1-1-1m0 5a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2h-6a1 1 0 0 1-1-1m0 6a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2h-6a1 1 0 0 1-1-1m0 5a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2h-6a1 1 0 0 1-1-1" clipRule="evenodd" /><Path fill="#141b34" d="M2.25 6.5a4.25 4.25 0 1 1 8.5 0 4.25 4.25 0 0 1-8.5 0m0 11a4.25 4.25 0 1 1 8.5 0 4.25 4.25 0 0 1-8.5 0" /></Svg>;
+export default ParagraphBulletsPoint02Icon;

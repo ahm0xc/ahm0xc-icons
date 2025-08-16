@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const ArrowUpLeft01Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M6.293 6.293a1 1 0 0 0 0 1.414l11 11a1 1 0 0 0 1.414-1.414l-11-11a1 1 0 0 0-1.414 0" clipRule="evenodd" /><Path fill="#141b34" d="M6.756 5.29c-.281.082-.662.225-.952.514s-.432.671-.514.952c-.09.31-.15.661-.192 1.014-.083.709-.103 1.54-.097 2.314a43 43 0 0 0 .134 2.998v.001a1 1 0 0 0 1.993-.167l-.018-.232A43 43 0 0 1 7 10.069c-.005-.742.016-1.479.085-2.067a5 5 0 0 1 .15-.766c.162-.048.472-.117.767-.151.588-.069 1.325-.09 2.066-.084a41 41 0 0 1 2.848.127 1 1 0 0 0 .168-1.993h-.002l-.253-.02a45 45 0 0 0-2.745-.114c-.773-.006-1.605.015-2.314.097a6.3 6.3 0 0 0-1.014.192" /></Svg>;
+export default ArrowUpLeft01Icon;

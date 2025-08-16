@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const Undo03Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M7.605 4.796a1 1 0 0 0-1.21-1.592l-1.154.876-.06.046C4.284 4.808 3.525 5.384 3 5.916 2.448 6.475 2 7.136 2 8s.448 1.525 1 2.084c.525.532 1.284 1.109 2.181 1.79l1.214.922a1 1 0 1 0 1.21-1.592l-1.154-.877C5.715 9.767 5.168 9.351 4.767 9H15a5 5 0 0 1 0 10h-4a1 1 0 1 0 0 2h4a7 7 0 1 0 0-14H4.767c.401-.35.948-.768 1.684-1.327z" clipRule="evenodd" /></Svg>;
+export default Undo03Icon;

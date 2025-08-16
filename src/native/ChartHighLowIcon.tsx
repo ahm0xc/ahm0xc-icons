@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const ChartHighLowIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M3 2a1 1 0 0 1 1 1v11c0 1.678.002 2.836.12 3.707.112.842.316 1.265.612 1.56.296.297.719.5 1.56.614.872.117 2.03.119 3.708.119h11a1 1 0 1 1 0 2H9.928c-1.589 0-2.882 0-3.902-.137-1.064-.143-1.979-.452-2.708-1.181s-1.038-1.644-1.18-2.708C2 16.954 2 15.66 2 14.072V3a1 1 0 0 1 1-1" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M10 4a1 1 0 0 1 1 1v1h1a1 1 0 1 1 0 2h-1v9a1 1 0 1 1-2 0v-1H8a1 1 0 1 1 0-2h1V5a1 1 0 0 1 1-1m8 0a1 1 0 0 1 1 1v1h1a1 1 0 1 1 0 2h-1v9a1 1 0 1 1-2 0v-1h-1a1 1 0 1 1 0-2h1V5a1 1 0 0 1 1-1" clipRule="evenodd" /></Svg>;
+export default ChartHighLowIcon;

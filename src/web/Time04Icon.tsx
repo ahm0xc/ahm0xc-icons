@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const Time04Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M12 1.25C6.063 1.25 1.25 6.063 1.25 12S6.063 22.75 12 22.75 22.75 17.937 22.75 12 17.937 1.25 12 1.25m4.707 7.457a1 1 0 0 0-1.414-1.414L12 10.586l-1.793-1.793a1 1 0 0 0-1.414 1.414L10.586 12l-.293.293a1 1 0 1 0 1.414 1.414l.293-.293.293.293a1 1 0 1 0 1.414-1.415L13.414 12z" clipRule="evenodd" /></svg>;
+export default Time04Icon;

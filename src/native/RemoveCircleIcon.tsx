@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const RemoveCircleIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M12 1.25c5.937 0 10.75 4.813 10.75 10.75S17.937 22.75 12 22.75 1.25 17.937 1.25 12 6.063 1.25 12 1.25M8 11a1 1 0 1 0 0 2h8a1 1 0 1 0 0-2z" /><Path fill="#141b34" d="M12 22.75c5.937 0 10.75-4.813 10.75-10.75S17.937 1.25 12 1.25 1.25 6.063 1.25 12 6.063 22.75 12 22.75M8 13a1 1 0 0 1 0-2h8l.102.005a1 1 0 0 1 0 1.99L16 13z" /></Svg>;
+export default RemoveCircleIcon;

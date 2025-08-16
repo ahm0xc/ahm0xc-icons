@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const Crown02Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M4 19.75a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H5a1 1 0 0 1-1-1" clipRule="evenodd" /><Path fill="#141b34" d="M10.616 3.173a1.5 1.5 0 0 1 2.769 0l2.07 4.968a.75.75 0 0 1-.228.877 1.25 1.25 0 1 0 1.965.604.75.75 0 0 1 .229-.799l2.554-2.171a1.7 1.7 0 0 1 2.276.074c.447.435.613 1.083.42 1.68l-.003.006-2.5 7.462a2.75 2.75 0 0 1-2.607 1.876H6.439a2.75 2.75 0 0 1-2.607-1.876L1.33 8.406a1.63 1.63 0 0 1 .42-1.68 1.7 1.7 0 0 1 2.276-.074l2.553 2.171c.23.196.32.51.23.798a1.25 1.25 0 1 0 1.965-.604.75.75 0 0 1-.228-.876z" /></Svg>;
+export default Crown02Icon;

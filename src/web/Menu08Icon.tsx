@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const Menu08Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M3 5a1 1 0 0 1 1-1h16a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1m15 8H6a1 1 0 1 1 0-2h12a1 1 0 1 1 0 2M7 19a1 1 0 0 1 1-1h8a1 1 0 1 1 0 2H8a1 1 0 0 1-1-1" clipRule="evenodd" /></svg>;
+export default Menu08Icon;

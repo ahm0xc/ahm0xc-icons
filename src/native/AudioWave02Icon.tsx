@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const AudioWave02Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M10.5 4a.5.5 0 0 0-.5.5v12a2.5 2.5 0 0 1-5 0v-7a.5.5 0 0 0-1 0V14a1 1 0 1 1-2 0V9.5a2.5 2.5 0 0 1 5 0v7a.5.5 0 0 0 1 0v-12a2.5 2.5 0 0 1 5 0v15a.5.5 0 0 0 1 0v-11a2.5 2.5 0 0 1 5 0v7a.5.5 0 0 0 1 0V12a1 1 0 1 1 2 0v3.5a2.5 2.5 0 0 1-5 0v-7a.5.5 0 0 0-1 0v11a2.5 2.5 0 0 1-5 0v-15a.5.5 0 0 0-.5-.5" clipRule="evenodd" /></Svg>;
+export default AudioWave02Icon;

@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const CloudServerIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M1.25 12a5.75 5.75 0 0 1 4.603-5.635 6.252 6.252 0 0 1 12.394.938A5.251 5.251 0 0 1 17.5 17.75H7A5.75 5.75 0 0 1 1.25 12" /><Path fill="#141b34" d="M12 16.25a.75.75 0 0 1 .75.75v1.75H13A1.75 1.75 0 0 1 14.678 20H19a.75.75 0 0 1 0 1.5h-4.322A1.75 1.75 0 0 1 13 22.75h-2a1.75 1.75 0 0 1-1.678-1.25H5A.75.75 0 0 1 5 20h4.322A1.75 1.75 0 0 1 11 18.75h.25V17a.75.75 0 0 1 .75-.75" /></Svg>;
+export default CloudServerIcon;

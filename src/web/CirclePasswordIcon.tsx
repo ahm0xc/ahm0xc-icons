@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const CirclePasswordIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M12 7.25a7.75 7.75 0 1 0 0 15.5 7.75 7.75 0 0 0 0-15.5M10 14a1 1 0 1 0 0 2h.007a1 1 0 1 0 0-2zm3.993 0a1 1 0 1 0 0 2H14a1 1 0 1 0 0-2z" clipRule="evenodd" /><path fill="#141b34" fillRule="evenodd" d="M6.5 6.75a5.5 5.5 0 1 1 11 0v3a1 1 0 1 1-2 0v-3a3.5 3.5 0 1 0-7 0v3a1 1 0 1 1-2 0z" clipRule="evenodd" /></svg>;
+export default CirclePasswordIcon;

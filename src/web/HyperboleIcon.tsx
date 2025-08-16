@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const HyperboleIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M12 1a1 1 0 0 1 1 1v9h9a1 1 0 1 1 0 2h-9v9a1 1 0 1 1-2 0v-9H2a1 1 0 1 1 0-2h9V2a1 1 0 0 1 1-1" clipRule="evenodd" /><path fill="#141b34" fillRule="evenodd" d="M22 8a1 1 0 0 1-1 1 6 6 0 0 1-6-6 1 1 0 1 1 2 0 4 4 0 0 0 4 4 1 1 0 0 1 1 1M2 16a1 1 0 0 1 1-1 6 6 0 0 1 6 6 1 1 0 1 1-2 0 4 4 0 0 0-4-4 1 1 0 0 1-1-1" clipRule="evenodd" /></svg>;
+export default HyperboleIcon;

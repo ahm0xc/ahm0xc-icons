@@ -1,0 +1,42 @@
+{
+  "name": "@ahm0xc/icons",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "./dist/web/index.js",
+  "module": "./dist/web/index.js",
+  "types": "./dist/web/index.d.ts",
+  "scripts": {
+    "generate": "bun scripts/generate.ts",
+    "build": "bun run generate && tsup",
+    "clean": "rm -rf dist src/web src/native"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/web/index.d.ts",
+      "default": "./dist/web/index.js"
+    },
+    "./react-native": {
+      "types": "./dist/native/index.d.ts",
+      "default": "./dist/native/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "svgo": "^4.0.0",
+    "tsup": "^8.5.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5",
+    "react": ">=18",
+    "react-native-svg": ">=14.0.0"
+  },
+  "dependencies": {
+    "@svgr/babel-plugin-transform-react-native-svg": "^8.1.0",
+    "@svgr/core": "^8.1.0",
+    "@svgr/plugin-jsx": "^8.1.0",
+    "@svgr/plugin-svgo": "^8.1.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}

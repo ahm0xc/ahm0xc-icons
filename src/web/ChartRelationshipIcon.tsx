@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const ChartRelationshipIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M18.5 5.5h-9a1 1 0 0 1 0-2h9a1 1 0 1 1 0 2M7.793 7.793a1 1 0 0 1 1.414 0l6.5 6.5a1 1 0 0 1-1.414 1.414l-6.5-6.5a1 1 0 0 1 0-1.414M4.5 7.5a1 1 0 0 1 1 1v11a1 1 0 1 1-2 0v-11a1 1 0 0 1 1-1" clipRule="evenodd" /><circle cx={5.944} cy={5.944} r={4.444} fill="#141b34" /><path fill="#141b34" d="M7 20a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" /><circle cx={16} cy={16} r={2.5} fill="#141b34" /><path fill="#141b34" d="M22.5 4.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" /></svg>;
+export default ChartRelationshipIcon;

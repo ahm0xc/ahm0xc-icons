@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const DialpadCircle01Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M1.25 4a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m8 0a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m8 0a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m-16 8a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m0 8a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m8-8a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m0 8a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m8-8a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0m0 8a2.75 2.75 0 1 1 5.5 0 2.75 2.75 0 0 1-5.5 0" /></Svg>;
+export default DialpadCircle01Icon;

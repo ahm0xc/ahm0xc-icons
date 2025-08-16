@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const UserMultipleIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M7.403 14.44A6.75 6.75 0 0 0 2.25 21c0 .414.336.75.75.75h12a.75.75 0 0 0 .75-.75 6.75 6.75 0 0 0-5.153-6.56A4.251 4.251 0 0 0 9 6.25a4.25 4.25 0 0 0-1.597 8.19" /><Path fill="#141b34" d="M10.985 5.102a5.752 5.752 0 0 1 2.512 8.98 8.3 8.3 0 0 1 3.088 3.668H21a.75.75 0 0 0 .75-.75 6.75 6.75 0 0 0-5.153-6.56 4.251 4.251 0 1 0-5.612-5.338" /></Svg>;
+export default UserMultipleIcon;

@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const TextUnderlineIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M5.5 2a1 1 0 0 1 1 1v7.5a5.5 5.5 0 1 0 11 0V3a1 1 0 1 1 2 0v7.5a7.5 7.5 0 0 1-15 0V3a1 1 0 0 1 1-1M2 21a1 1 0 0 1 1-1h18a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1" clipRule="evenodd" /></svg>;
+export default TextUnderlineIcon;

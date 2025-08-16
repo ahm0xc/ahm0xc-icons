@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const AudioWave02Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M10.5 4a.5.5 0 0 0-.5.5v12a2.5 2.5 0 0 1-5 0v-7a.5.5 0 0 0-1 0V14a1 1 0 1 1-2 0V9.5a2.5 2.5 0 0 1 5 0v7a.5.5 0 0 0 1 0v-12a2.5 2.5 0 0 1 5 0v15a.5.5 0 0 0 1 0v-11a2.5 2.5 0 0 1 5 0v7a.5.5 0 0 0 1 0V12a1 1 0 1 1 2 0v3.5a2.5 2.5 0 0 1-5 0v-7a.5.5 0 0 0-1 0v11a2.5 2.5 0 0 1-5 0v-15a.5.5 0 0 0-.5-.5" clipRule="evenodd" /></svg>;
+export default AudioWave02Icon;

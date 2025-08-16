@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const WorkflowCircle02Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M7.168 3.945a1 1 0 0 1 1.387-.277l7.5 5a1 1 0 0 1 .026 1.646l-5.82 4.158 6.294 4.196a1 1 0 1 1-1.11 1.664l-7.5-5a1 1 0 0 1-.026-1.646l5.82-4.158-6.294-4.196a1 1 0 0 1-.277-1.387" clipRule="evenodd" /><path fill="#141b34" d="M15.25 19.5a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0m0-10a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0m-13 5a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0m0-10a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0" /></svg>;
+export default WorkflowCircle02Icon;

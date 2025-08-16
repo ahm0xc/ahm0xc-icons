@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const Quran03Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 25 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M17.25 19.5a3.5 3.5 0 0 1 3.5-3.5 1 1 0 1 1 0 2 1.5 1.5 0 0 0 0 3 1 1 0 1 1 0 2 3.5 3.5 0 0 1-3.5-3.5" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M3.25 19.5a3.5 3.5 0 0 1 3.5-3.5h14a1 1 0 1 1 0 2h-14a1.5 1.5 0 0 0 0 3h14a1 1 0 1 1 0 2h-14a3.5 3.5 0 0 1-3.5-3.5" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M3.25 19.5v-14A4.25 4.25 0 0 1 7.5 1.25h10a4.25 4.25 0 0 1 4.25 4.25V17a.75.75 0 0 1-.75.75H6.5a1.75 1.75 0 0 0-1.75 1.75.75.75 0 0 1-1.5 0m8.265-12.077a1 1 0 1 0-1.032-1.713 4.23 4.23 0 1 0 5.807 5.807 1 1 0 1 0-1.713-1.032 2.23 2.23 0 1 1-3.062-3.062M14 7.001a1 1 0 0 0 0 2h.009a1 1 0 1 0 0-2z" clipRule="evenodd" /></Svg>;
+export default Quran03Icon;

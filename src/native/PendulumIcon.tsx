@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const PendulumIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M3.25 18.5a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0" /><Path fill="#141b34" d="M8.25 18.5a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0m8.25 0a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0" /><Path fill="#141b34" fillRule="evenodd" d="M18.21 4.25H20a1 1 0 1 0 0-2H2a1 1 0 0 0 0 2h3.5v12a1 1 0 1 0 2 0v-12h3v12a1 1 0 1 0 2 0v-12h3.674l2.344 12.189a1 1 0 1 0 1.964-.378z" clipRule="evenodd" /></Svg>;
+export default PendulumIcon;

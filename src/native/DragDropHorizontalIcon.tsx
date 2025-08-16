@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const DragDropHorizontalIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M18 6a2 2 0 0 1 2 2v.006a2 2 0 1 1-4 0V8a2 2 0 0 1 2-2m0 7.994a2 2 0 0 1 2 2V16a2 2 0 1 1-4 0v-.006a2 2 0 0 1 2-2M12 6a2 2 0 0 1 2 2v.006a2 2 0 1 1-4 0V8a2 2 0 0 1 2-2m0 7.994a2 2 0 0 1 2 2V16a2 2 0 1 1-4 0v-.006a2 2 0 0 1 2-2M6 6a2 2 0 0 1 2 2v.006a2 2 0 0 1-4 0V8a2 2 0 0 1 2-2m0 7.994a2 2 0 0 1 2 2V16a2 2 0 1 1-4 0v-.006a2 2 0 0 1 2-2" clipRule="evenodd" /></Svg>;
+export default DragDropHorizontalIcon;

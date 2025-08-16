@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const UserLock02Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M4.25 8a5.25 5.25 0 1 1 7.005 4.95 7.75 7.75 0 0 1 5.995 7.55.75.75 0 0 1-.75.75h-14a.75.75 0 0 1-.75-.75 7.75 7.75 0 0 1 5.995-7.55A5.25 5.25 0 0 1 4.25 8" /><Path fill="#141b34" fillRule="evenodd" d="M21.25 9.418V8.5a2.25 2.25 0 0 0-4.5 0v.918c-.591.281-1 .884-1 1.582v2c0 .966.784 1.75 1.75 1.75h3A1.75 1.75 0 0 0 22.25 13v-2c0-.698-.409-1.3-1-1.582m-3-.918a.75.75 0 0 1 1.5 0v.75h-1.5z" clipRule="evenodd" /></Svg>;
+export default UserLock02Icon;

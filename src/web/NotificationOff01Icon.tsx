@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const NotificationOff01Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" d="M15.75 20a4.249 4.249 0 0 1-7.5 0zm3.361-1.25H4.77a2.519 2.519 0 0 1-1.782-4.3l.604-.603.15-.165c.327-.4.509-.904.509-1.426V9.5c0-1.593.481-3.074 1.306-4.306zM12 1.75a7.75 7.75 0 0 1 7.75 7.75v2.756c0 .597.237 1.169.66 1.59l.603.604a2.52 2.52 0 0 1 .737 1.781c0 .56-.185 1.073-.493 1.49L7.062 3.527A7.72 7.72 0 0 1 12 1.75" /><path fill="#141b34" fillRule="evenodd" d="M1.543 1.543a1 1 0 0 1 1.414 0l19.5 19.5a1 1 0 0 1-1.414 1.414l-19.5-19.5a1 1 0 0 1 0-1.414" clipRule="evenodd" /></svg>;
+export default NotificationOff01Icon;

@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const UserTime02Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M5.25 6a4.25 4.25 0 1 1 8.5 0 4.25 4.25 0 0 1-8.5 0" /><Path fill="#141b34" fillRule="evenodd" d="M17 12.75a4.75 4.75 0 1 0 0 9.5 4.75 4.75 0 0 0 0-9.5m.75 2.75a.75.75 0 0 0-1.5 0v2.4a.75.75 0 0 0 .471.696l1.5.6a.75.75 0 0 0 .558-1.392l-1.029-.412z" clipRule="evenodd" /><Path fill="#141b34" d="M13.448 12.357A6.24 6.24 0 0 0 10.75 17.5c0 .608.087 1.195.248 1.75H4a1.75 1.75 0 0 1-1.75-1.75v-1.03c0-1.436.65-2.984 2.129-3.658C5.86 12.136 7.62 11.75 9.5 11.75c1.404 0 2.742.216 3.948.607" /></Svg>;
+export default UserTime02Icon;

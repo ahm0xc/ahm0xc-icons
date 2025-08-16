@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const WorkflowCircle06Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M6 7a1 1 0 0 1 1 1 5 5 0 0 0 5 5h3a1 1 0 1 1 0 2h-3a6.98 6.98 0 0 1-5-2.101V16a1 1 0 1 1-2 0V8a1 1 0 0 1 1-1" clipRule="evenodd" /><Path fill="#141b34" d="M2.25 5a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0m12 9a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0m-12 5a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0" /></Svg>;
+export default WorkflowCircle06Icon;

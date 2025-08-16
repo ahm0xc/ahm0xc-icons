@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const CloudSavingDone02Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M12 11.25a5.75 5.75 0 1 0 0 11.5 5.75 5.75 0 0 0 0-11.5m2.022 5.3a.75.75 0 0 0-.711-1.322c-.778.42-1.42 1.255-1.832 1.879l-.154.24a3.2 3.2 0 0 0-.669-.468.75.75 0 0 0-.654 1.35c.042.025.155.096.236.162.162.131.376.343.56.656a.75.75 0 0 0 1.323-.056 11 11 0 0 1 .61-1.057c.398-.604.867-1.157 1.291-1.385" clipRule="evenodd" /><path fill="#141b34" d="M5.853 6.365a5.752 5.752 0 0 0-1.097 10.93 7.25 7.25 0 1 1 14.48.16 5.252 5.252 0 0 0-.99-10.152 6.25 6.25 0 0 0-12.393-.938" /></svg>;
+export default CloudSavingDone02Icon;

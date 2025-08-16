@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const EthereumEllipseIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M12 1.25C6.063 1.25 1.25 6.063 1.25 12S6.063 22.75 12 22.75 22.75 17.937 22.75 12 17.937 1.25 12 1.25m0 4a.75.75 0 0 1 .624.334l3.698 5.547L12 12.702l-4.322-1.571 3.698-5.547A.75.75 0 0 1 12 5.25m.257 8.955 4.19-1.524-3.823 5.735a.75.75 0 0 1-1.248 0l-3.823-5.735 4.191 1.524a.75.75 0 0 0 .513 0" clipRule="evenodd" /></svg>;
+export default EthereumEllipseIcon;

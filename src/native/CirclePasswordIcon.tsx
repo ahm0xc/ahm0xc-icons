@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const CirclePasswordIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M12 7.25a7.75 7.75 0 1 0 0 15.5 7.75 7.75 0 0 0 0-15.5M10 14a1 1 0 1 0 0 2h.007a1 1 0 1 0 0-2zm3.993 0a1 1 0 1 0 0 2H14a1 1 0 1 0 0-2z" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M6.5 6.75a5.5 5.5 0 1 1 11 0v3a1 1 0 1 1-2 0v-3a3.5 3.5 0 1 0-7 0v3a1 1 0 1 1-2 0z" clipRule="evenodd" /></Svg>;
+export default CirclePasswordIcon;

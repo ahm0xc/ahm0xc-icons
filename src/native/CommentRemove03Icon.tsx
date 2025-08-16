@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const CommentRemove03Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M12 2.25c-3.089 0-5.763.641-7.686 2.015C2.356 5.663 1.25 7.77 1.25 10.5c0 4.122 2.753 6.944 5.33 8.684a21.4 21.4 0 0 0 3.564 1.92c.478.203 1.329.504 1.627.61l.013.004A.75.75 0 0 0 12.75 21v-2.263c2.771-.097 5.17-.74 6.936-2.002 1.957-1.398 3.064-3.506 3.064-6.235s-1.107-4.837-3.064-6.235C17.763 2.89 15.089 2.25 12 2.25M9.707 6.793a1 1 0 0 0-1.414 1.414l2.293 2.293-2.293 2.293a1 1 0 1 0 1.414 1.414L12 11.914l2.293 2.293a1 1 0 0 0 1.414-1.414L13.414 10.5l2.293-2.293a1 1 0 0 0-1.414-1.414L12 9.086z" clipRule="evenodd" /></Svg>;
+export default CommentRemove03Icon;

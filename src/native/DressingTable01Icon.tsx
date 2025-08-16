@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const DressingTable01Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M12 3a5 5 0 0 0-5 5v6a1 1 0 1 1-2 0V8a7 7 0 0 1 14 0v6a1 1 0 1 1-2 0V8a5 5 0 0 0-5-5" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M11.53 4.47a.75.75 0 0 1 0 1.06l-1 1a.75.75 0 1 1-1.06-1.06l1-1a.75.75 0 0 1 1.06 0m2 1a.75.75 0 0 1 0 1.06l-2 2a.75.75 0 1 1-1.06-1.06l2-2a.75.75 0 0 1 1.06 0M6 19.75V22a1 1 0 1 1-2 0v-7a1 1 0 1 1 0-2h16a1 1 0 1 1 0 2v7a1 1 0 1 1-2 0v-2.25zm5.5-4a.75.75 0 0 0 0 1.5h1a.75.75 0 0 0 0-1.5z" clipRule="evenodd" /></Svg>;
+export default DressingTable01Icon;

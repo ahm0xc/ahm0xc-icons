@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const TextIndentMoreIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M14 4.5a1 1 0 0 1 1-1h5a1 1 0 1 1 0 2h-5a1 1 0 0 1-1-1m0 5a1 1 0 0 1 1-1h3a1 1 0 1 1 0 2h-3a1 1 0 0 1-1-1m0 5a1 1 0 0 1 1-1h5a1 1 0 1 1 0 2h-5a1 1 0 0 1-1-1m0 5a1 1 0 0 1 1-1h3a1 1 0 1 1 0 2h-3a1 1 0 0 1-1-1M11 2a1 1 0 0 1 1 1v18a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1" clipRule="evenodd" /><path fill="#141b34" d="M3.221 7.873a1 1 0 0 1 1.406-.152L6.17 8.964c.606.488 1.195.963 1.57 1.362.4.427.76.964.76 1.674s-.36 1.247-.76 1.674c-.375.4-.91.83-1.517 1.32l-1.596 1.285A1 1 0 0 1 3 15.5v-7c0-.22.072-.442.221-.627" /></svg>;
+export default TextIndentMoreIcon;

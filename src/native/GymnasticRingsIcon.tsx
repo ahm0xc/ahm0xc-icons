@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const GymnasticRingsIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M16.5 12a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9M10 16.5a6.5 6.5 0 1 1 13 0 6.5 6.5 0 0 1-13 0" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M16.5 1a1 1 0 0 1 1 1v9a1 1 0 1 1-2 0V2a1 1 0 0 1 1-1M7.513 8A4.507 4.507 0 0 0 3 12.5c0 2.64 2.403 4.769 5.028 4.472a1 1 0 1 1 .225 1.988C4.453 19.389 1 16.347 1 12.5 1 8.909 3.918 6 7.513 6a6.51 6.51 0 0 1 5.3 2.72 1 1 0 0 1-1.626 1.166A4.51 4.51 0 0 0 7.513 8" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M7.5 1a1 1 0 0 1 1 1v5a1 1 0 1 1-2 0V2a1 1 0 0 1 1-1" clipRule="evenodd" /></Svg>;
+export default GymnasticRingsIcon;

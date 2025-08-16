@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const CircleLockMinus02Icon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M5 6.75a5.5 5.5 0 1 1 11 0v3a1 1 0 1 1-2 0v-3a3.5 3.5 0 1 0-7 0v3a1 1 0 1 1-2 0z" clipRule="evenodd" /><Path fill="#141b34" d="M10.5 7.25a7.75 7.75 0 1 0 .608 15.477c.46-.036.69-.054.763-.215.073-.16-.083-.373-.397-.797A6.25 6.25 0 0 1 16.5 11.75c.487 0 .73 0 .82-.134l.022-.042c.067-.147-.046-.327-.273-.688A7.75 7.75 0 0 0 10.5 7.25" /><Path fill="#141b34" fillRule="evenodd" d="M16.5 13.25a4.75 4.75 0 1 0 0 9.5 4.75 4.75 0 0 0 0-9.5m-1.332 4a.75.75 0 0 0 0 1.5h2.667a.75.75 0 0 0 0-1.5z" clipRule="evenodd" /></Svg>;
+export default CircleLockMinus02Icon;

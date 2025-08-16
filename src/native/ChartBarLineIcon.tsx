@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const ChartBarLineIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M4 14a1 1 0 0 1 1 1v4a1 1 0 1 1-2 0v-4a1 1 0 0 1 1-1m8-6a1 1 0 0 1 1 1v10a1 1 0 1 1-2 0V9a1 1 0 0 1 1-1m11 14a1 1 0 0 1-1 1H2a1 1 0 1 1 0-2h20a1 1 0 0 1 1 1m-3-10a1 1 0 0 1 1 1v6a1 1 0 1 1-2 0v-6a1 1 0 0 1 1-1" clipRule="evenodd" /><Path fill="#141b34" d="M9 4a3 3 0 1 1 5.977.37l2.94 1.47a3 3 0 1 1-.895 1.789l-2.94-1.47A3 3 0 0 1 12 7a3 3 0 0 1-1.663-.503L6.863 9.103a3 3 0 1 1-1.2-1.6l3.474-2.606A3 3 0 0 1 9 4" /></Svg>;
+export default ChartBarLineIcon;

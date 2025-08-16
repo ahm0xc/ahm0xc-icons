@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const HelpCircleIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" d="M12 1.25c5.937 0 10.75 4.813 10.75 10.75S17.937 22.75 12 22.75 1.25 17.937 1.25 12 6.063 1.25 12 1.25M12 16a1 1 0 1 0 0 2h.009l.102-.005a1 1 0 0 0 0-1.99L12.01 16zm0-10a3.5 3.5 0 0 0-3.5 3.5 1 1 0 1 0 2 0 1.5 1.5 0 1 1 2.488 1.129l-.141.11c-.37.253-.811.592-1.166 1.019-.359.432-.681 1.017-.681 1.742a1 1 0 1 0 2 0c0-.104.043-.252.219-.464.18-.217.444-.432.758-.647l.168-.123A3.5 3.5 0 0 0 12 6" /></svg>;
+export default HelpCircleIcon;

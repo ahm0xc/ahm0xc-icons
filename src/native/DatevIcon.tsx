@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const DatevIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M.75 9.5a.5.5 0 0 1 .5-.5h1a3 3 0 1 1 0 6h-1a.5.5 0 0 1-.5-.5zm1 .5v4h.5a2 2 0 1 0 0-4zm6-1a.5.5 0 0 1 .464.314l2 5A.5.5 0 0 1 9.75 15H8.036a.5.5 0 0 1 0-1h.975L7.75 10.846l-1.536 3.84a.5.5 0 1 1-.928-.372l2-5A.5.5 0 0 1 7.75 9m10.814.036a.5.5 0 0 1 .65.278l1.536 3.84L22.012 10h-.976a.5.5 0 0 1 0-1h1.714a.5.5 0 0 1 .464.686l-2 5a.5.5 0 0 1-.928 0l-2-5a.5.5 0 0 1 .278-.65M9.75 9.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 0 1h-1v4.5a.5.5 0 0 1-1 0V10h-1a.5.5 0 0 1-.5-.5m4.5 0a.5.5 0 0 1 .5-.5h2.5a.5.5 0 0 1 0 1h-2v1.5h2a.5.5 0 0 1 0 1h-2V14h2a.5.5 0 0 1 0 1h-2.5a.5.5 0 0 1-.5-.5z" clipRule="evenodd" /></Svg>;
+export default DatevIcon;

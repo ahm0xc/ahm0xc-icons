@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const DashboardCircleAddIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M17.25 2.25a1 1 0 0 1 1 1v2.5h2.5a1 1 0 1 1 0 2h-2.5v2.5a1 1 0 1 1-2 0v-2.5h-2.5a1 1 0 1 1 0-2h2.5v-2.5a1 1 0 0 1 1-1" clipRule="evenodd" /><path fill="#141b34" d="M2.25 6.75a4.5 4.5 0 1 0 9 0 4.5 4.5 0 0 0-9 0m10.5 10.5a4.5 4.5 0 1 0 9 0 4.5 4.5 0 0 0-9 0m-10.5 0a4.5 4.5 0 1 0 9 0 4.5 4.5 0 0 0-9 0" /></svg>;
+export default DashboardCircleAddIcon;

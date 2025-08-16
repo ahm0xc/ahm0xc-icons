@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const MedalSecondPlaceIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M15.929 2.621a1 1 0 1 0-1.857-.742l-1 2.5a1 1 0 0 0 1.857.742zm-5.51-.765a1 1 0 1 0-1.838.788l2.431 5.673q-.736.1-1.418.342L6.406 1.827a1 1 0 0 0-1.812.846l3.222 6.905a7.25 7.25 0 1 0 8.367 0l3.223-6.905a1 1 0 0 0-1.812-.846L14.406 8.66a7 7 0 0 0-1.204-.31zM11.57 13.95l-.52.561a.75.75 0 1 1-1.1-1.02l.547-.589a2.186 2.186 0 0 1 3.316.237c.623.84.575 2.006-.115 2.792l-1.353 1.32h1.086a.75.75 0 1 1 0 1.5H10.5a.75.75 0 0 1-.523-1.287l2.61-2.542a.726.726 0 0 0 .021-.89.686.686 0 0 0-1.038-.082" clipRule="evenodd" /></svg>;
+export default MedalSecondPlaceIcon;

@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const Css3Icon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" fillRule="evenodd" d="M4.75 1.75A1.75 1.75 0 0 0 3 3.5l1.864 14.492a2.75 2.75 0 0 0 1.59 2.152l3.996 1.816a3.24 3.24 0 0 0 2.5.075l4.956-1.907a2.75 2.75 0 0 0 1.74-2.214L21.5 3.5a1.75 1.75 0 0 0-1.75-1.75zm2.75 4a.75.75 0 0 0 0 1.5h5.98l-5.83 3.087A.75.75 0 0 0 8 11.75h7.171l-.367 3.669L12 16.22l-2.804-.801-.15-1.493a.75.75 0 0 0-1.492.149l.2 2a.75.75 0 0 0 .54.646l3.5 1a.75.75 0 0 0 .412 0l3.5-1a.75.75 0 0 0 .54-.646l.5-5A.75.75 0 0 0 16 10.25h-4.98l5.83-3.087a.75.75 0 0 0-.35-1.413z" clipRule="evenodd" /></svg>;
+export default Css3Icon;

@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const CommandIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M8 9a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1zm2 1v4h4v-4z" clipRule="evenodd" /><Path fill="#141b34" fillRule="evenodd" d="M14 15a1 1 0 0 1 1-1h3a4 4 0 1 1-4 4zm2 1v2a2 2 0 1 0 2-2zm-10 .002a2 2 0 1 0 2 2v-2zm-4 2a4 4 0 0 1 4-4h3a1 1 0 0 1 1 1v3a4 4 0 0 1-8 0M14 6a4 4 0 1 1 4 4h-3a1 1 0 0 1-1-1zm4-2a2 2 0 0 0-2 2v2h2a2 2 0 1 0 0-4M2 6a4 4 0 1 1 8 0v3a1 1 0 0 1-1 1H6a4 4 0 0 1-4-4m4-2a2 2 0 1 0 0 4h2V6a2 2 0 0 0-2-2" clipRule="evenodd" /></Svg>;
+export default CommandIcon;

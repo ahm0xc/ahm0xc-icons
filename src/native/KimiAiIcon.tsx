@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const KimiAiIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" d="M21 4.75a1.75 1.75 0 1 0-3.5 0V6a.5.5 0 0 0 .5.5h1.25A1.75 1.75 0 0 0 21 4.75M5 6.5H3.5A.5.5 0 0 0 3 7v13.5a.5.5 0 0 0 .5.5H5a.5.5 0 0 0 .5-.5v-2.793a.5.5 0 0 1 .146-.353l2.11-2.11 6.07 4.823A4.3 4.3 0 0 0 16 20.97c.274.032.499-.195.499-.471v-2c0-.276-.226-.496-.497-.543a2.9 2.9 0 0 1-1.29-.573L9.61 13.389l6.035-6.035a.5.5 0 0 0-.353-.854h-2.086a.5.5 0 0 0-.353.146L5.5 14V7a.5.5 0 0 0-.5-.5" /></Svg>;
+export default KimiAiIcon;

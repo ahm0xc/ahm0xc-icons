@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const W3SchoolsIcon = (props: SVGProps<SVGSVGElement>) => <svg fill="none" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="#141b34" d="M6 8.5H2l6 10 4.5-7 4.5 7 2-3.5-4-6.5h-5l-2 3z" /><path fill="#141b34" fillRule="evenodd" d="M17.5 6.25a.75.75 0 0 1 .75-.75h3a.75.75 0 0 1 .53 1.28l-.98.98A2.25 2.25 0 0 1 19.75 12c-.932 0-1.883-.583-2.207-1.5a.75.75 0 1 1 1.414-.5c.088.248.42.5.793.5a.75.75 0 0 0 0-1.5h-.5a.75.75 0 0 1-.53-1.28l.72-.72h-1.19a.75.75 0 0 1-.75-.75" clipRule="evenodd" /></svg>;
+export default W3SchoolsIcon;

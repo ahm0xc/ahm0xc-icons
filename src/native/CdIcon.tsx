@@ -1,0 +1,4 @@
+import Svg, { Path } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const CdIcon = (props: SvgProps) => <Svg fill="none" viewBox="0 0 24 24" width={24} height={24} {...props}><Path fill="#141b34" fillRule="evenodd" d="M1.25 12C1.25 6.063 6.063 1.25 12 1.25S22.75 6.063 22.75 12 17.937 22.75 12 22.75 1.25 17.937 1.25 12M12 9.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5m4.486-3.593a.75.75 0 1 0-.92 1.186c.506.392.95.865 1.313 1.4a.75.75 0 0 0 1.242-.84 7.6 7.6 0 0 0-1.635-1.746m-9.37 9.655a.75.75 0 1 0-1.232.855 7.6 7.6 0 0 0 1.587 1.676.75.75 0 0 0 .92-1.186 6.1 6.1 0 0 1-1.275-1.345" clipRule="evenodd" /></Svg>;
+export default CdIcon;
